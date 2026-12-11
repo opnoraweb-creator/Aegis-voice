@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aegis-voice.digiprofiles.in/sitemap.xml
+Sitemap: https://aegis-voice-app.digiprofiles.in/sitemap.xml
