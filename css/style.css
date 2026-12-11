@@ -1263,3 +1263,37 @@ img {
     animation: none;
   }
 }
+
+/* CONTINUOUS 360 DEGREE AEGIS ROTATION */
+
+.hero-image {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 360px !important;
+  height: 360px !important;
+  max-width: 85vw;
+  object-fit: contain;
+  border-radius: 50%;
+
+  animation: aegisSpin 8s linear infinite !important;
+
+  transform-origin: center center;
+
+  filter:
+    drop-shadow(0 0 15px rgba(255,60,35,.7))
+    drop-shadow(0 0 35px rgba(255,120,35,.4));
+}
+
+@keyframes aegisSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
