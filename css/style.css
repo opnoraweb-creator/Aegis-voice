@@ -1191,3 +1191,75 @@ img {
     transform: translateY(0);
   }
 }
+
+/* AEGIS VOICE ENHANCED ANIMATIONS */
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  width: 75%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(255,113,56,.35);
+  border-radius: 50%;
+  animation: shieldPulse 4s ease-in-out infinite;
+}
+
+.hero-image::after {
+  content: "";
+  position: absolute;
+  width: 65%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(245,189,85,.25);
+  border-radius: 50%;
+  animation: shieldPulse 4s ease-in-out infinite 1s;
+}
+
+@keyframes shieldPulse {
+  0%, 100% {
+    transform: scale(.85);
+    opacity: .2;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: .8;
+  }
+}
+
+.hero h1 .gradient-text {
+  position: relative;
+  background-size: 200% auto;
+  animation: gradientMove 3s linear infinite;
+}
+
+.hero h1 .gradient-text::after {
+  content: "";
+  position: absolute;
+  bottom: -9px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #FF7138, #F5BD55);
+  animation: underlineGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes underlineGlow {
+  from { opacity: .35; transform: scaleX(.65); }
+  to { opacity: 1; transform: scaleX(1); }
+}
+
+.feature-icon {
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.feature-card:hover .feature-icon {
+  transform: rotate(-8deg) scale(1.12);
+  box-shadow: 0 0 25px rgba(255,113,56,.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-image::before,
+  .hero-image::after {
+    animation: none;
+  }
+}
