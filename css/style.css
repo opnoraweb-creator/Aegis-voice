@@ -1129,3 +1129,65 @@ img {
   }
 
 }
+
+/* JAVASCRIPT SCROLL REVEAL */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* NAVBAR SCROLL */
+
+.navbar.scrolled {
+  background: rgba(12,12,12,0.97);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* ACTIVE NAV LINK */
+
+.nav-links a.active-link {
+  color: #F5BD55;
+}
+
+/* MENU ANIMATION */
+
+.menu-toggle.open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.open span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+.menu-toggle span {
+  transition: 0.3s ease;
+}
+
+/* HERO ENTRANCE */
+
+.hero h1.hero-loaded {
+  animation: heroTitleIn 1s ease both;
+}
+
+@keyframes heroTitleIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
