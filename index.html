@@ -4,424 +4,952 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Aegis Voice | Your Voice, Your Shield</title>
+  <title>Aegis Voice – Your Voice, Your Shield</title>
 
-  <meta name="description" content="Aegis Voice is a voice-activated emergency safety application featuring emergency SOS, location sharing, SMS alerts and emergency calling.">
+  <meta name="description" content="Aegis Voice is a voice-activated emergency safety application featuring Voice Activated SOS, Live Location Sharing, SMS Alerts and Emergency Calling.">
 
-  <meta name="keywords" content="Aegis Voice, Emergency Safety App, Voice Activated SOS, Personal Safety, Emergency Alert">
+  <meta name="keywords" content="Aegis Voice, Emergency Safety App, Voice Activated SOS, Personal Safety App, Emergency Alert, Live Location Sharing">
 
   <meta name="author" content="Aegis Voice">
 
   <meta name="theme-color" content="#151515">
 
+  <meta name="robots" content="index, follow">
+
+  <!-- CANONICAL URL: Update after choosing final domain -->
+  <!-- <link rel="canonical" href="https://YOUR-DOMAIN/"> -->
+
+  <!-- FAVICON -->
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+
+  <!-- CSS -->
   <link rel="stylesheet" href="css/style.css">
 
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- OPEN GRAPH -->
   <meta property="og:title" content="Aegis Voice – Your Voice, Your Shield">
-  <meta property="og:description" content="A smart, discreet and fast emergency safety app that works with your voice.">
+  <meta property="og:description" content="A smart, discreet and fast emergency safety app that works with your voice, even when you can't use your phone.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/images/hero.png">
+  <meta property="og:image:alt" content="Aegis Voice Emergency Safety Application">
+
+  <!-- TWITTER -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aegis Voice">
+  <meta name="twitter:description" content="Your Voice. Your Shield.">
+  <meta name="twitter:image" content="assets/images/hero.png">
+
 </head>
 
 <body>
 
   <!-- BACKGROUND EFFECTS -->
+
   <div class="background-effects">
     <div class="glow glow-one"></div>
     <div class="glow glow-two"></div>
   </div>
 
+
   <!-- NAVBAR -->
+
   <header class="navbar">
+
     <div class="nav-container">
 
-      <a href="index.html" class="brand">
-        <img src="assets/images/logo.png" alt="Aegis Voice Logo">
+      <a href="#home" class="brand">
+
+        <img
+          src="assets/images/logo.png"
+          alt="Aegis Voice Logo"
+          width="46"
+          height="46">
+
         <div class="brand-text">
           <span>AEGIS VOICE</span>
           <small>YOUR VOICE. YOUR SHIELD.</small>
         </div>
+
       </a>
 
-      <button class="menu-toggle" id="menuToggle"
-              aria-label="Open navigation" aria-expanded="false">
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="navLinks">
+
         <span></span>
         <span></span>
         <span></span>
+
       </button>
 
+
       <nav class="nav-links" id="navLinks">
+
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#features">Features</a>
         <a href="#how-it-works">How It Works</a>
         <a href="#app-status">App Status</a>
-        <a href="help-support.html">Help</a>
-      </nav>
+        <a href="help-guide.html">Help</a>
 
-    </div>
-  </header>
-
-
-  <!-- HERO SECTION -->
-  <main>
-
-    <section class="hero section" id="home">
-
-      <div class="hero-content">
-
-        <div class="status-pill">
-          <span class="status-dot"></span>
-          INTERNAL TESTING
-        </div>
-
-        <p class="eyebrow">VOICE-ACTIVATED EMERGENCY SAFETY PLATFORM</p>
-
-        <h1>
-          Your Voice,
-          <span class="gradient-text">Your Shield.</span>
-        </h1>
-
-        <p class="hero-description">
-          A smart, discreet and fast emergency app that works
-          with your voice, even when you can't use your phone.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#features" class="btn btn-primary">
-            Explore Aegis Voice <span>↗</span>
-          </a>
-
-          <a href="help-support.html" class="btn btn-outline">
-            App Help & Support
-          </a>
-        </div>
-
-        <div class="hero-note">
-          <span class="note-icon">✦</span>
-          Designed for personal emergency safety.
-        </div>
-
-      </div>
-
-      <div class="hero-image">
-        <div class="image-glow"></div>
-        <img
-          src="assets/images/hero.png"
-          alt="Aegis Voice Emergency Safety App"
-          fetchpriority="high">
-        <div class="floating-label">
-          <span class="status-dot"></span>
-          A New Approach to Personal Safety
-        </div>
-      </div>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section class="section about-section" id="about">
-
-      <div class="section-heading">
-        <p class="eyebrow">INTRODUCING AEGIS VOICE</p>
-        <h2>Safety Starts With <span class="gradient-text">Your Voice.</span></h2>
-      </div>
-
-      <div class="about-content">
-
-        <p>
-          Aegis Voice is an emergency safety application developed
-          by EKALAVYU. The project focuses on voice-based emergency
-          activation and safety-oriented mobile technology.
-        </p>
-
-        <p>
-          The app is designed to help users initiate an emergency
-          response through a configured Secret Word and access
-          essential safety features.
-        </p>
-
-      </div>
-
-    </section>
-
-
-    <!-- FEATURES SECTION -->
-    <section class="section features-section" id="features">
-
-      <div class="section-heading">
-        <p class="eyebrow">WHAT MAKES IT DIFFERENT</p>
-        <h2>Key <span class="gradient-text">Features</span></h2>
-        <p>Explore the core safety features of Aegis Voice.</p>
-      </div>
-
-      <div class="features-grid">
-
-        <article class="feature-card">
-          <div class="feature-icon orange">🎙</div>
-          <h3>Voice Activated SOS</h3>
-          <p>
-            Use your own Secret Word to instantly trigger
-            an emergency alert.
-          </p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon gold">📍</div>
-          <h3>Live Location Sharing</h3>
-          <p>
-            Sends your real-time location to your
-            trusted contacts.
-          </p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon orange">✉</div>
-          <h3>SMS Alerts</h3>
-          <p>
-            Automatically sends an emergency message
-            with your location link.
-          </p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon gold">☎</div>
-          <h3>Emergency Call</h3>
-          <p>
-            Can auto-dial your selected
-            emergency contacts.
-          </p>
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- HOW IT WORKS -->
-    <section class="section how-section" id="how-it-works">
-
-      <div class="section-heading">
-        <p class="eyebrow">SIMPLE EMERGENCY WORKFLOW</p>
-        <h2>How It <span class="gradient-text">Works?</span></h2>
-      </div>
-
-      <div class="steps-container">
-
-        <article class="step-card">
-          <div class="step-number">01</div>
-          <div>
-            <h3>Set Up</h3>
-            <p>
-              Add your emergency contacts and set a Secret Word.
-            </p>
-          </div>
-        </article>
-
-        <article class="step-card">
-          <div class="step-number">02</div>
-          <div>
-            <h3>Monitoring</h3>
-            <p>
-              The app runs in the background and keeps listening
-              for your Secret Word.
-            </p>
-          </div>
-        </article>
-
-        <article class="step-card">
-          <div class="step-number">03</div>
-          <div>
-            <h3>Emergency Trigger</h3>
-            <p>
-              Say your Secret Word (e.g. "Help Me").
-              The app automatically:
-            </p>
-
-            <ul class="check-list">
-              <li>Gets your live location</li>
-              <li>Sends SMS with location link</li>
-              <li>Makes an emergency call to your selected contacts</li>
-            </ul>
-
-          </div>
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- USE CASES -->
-    <section class="section use-section">
-
-      <div class="section-heading">
-        <p class="eyebrow">BUILT FOR REAL-WORLD NEEDS</p>
-        <h2>Use <span class="gradient-text">Cases</span></h2>
-      </div>
-
-      <div class="use-grid">
-
-        <div class="use-card">
-          <span>01</span>
-          <h3>Personal Safety</h3>
-          <p>Personal safety in unsafe situations.</p>
-        </div>
-
-        <div class="use-card">
-          <span>02</span>
-          <h3>Women & Students</h3>
-          <p>For women, students, professionals and travelers.</p>
-        </div>
-
-        <div class="use-card">
-          <span>03</span>
-          <h3>Quick Response</h3>
-          <p>Quick and discreet emergency response.</p>
-        </div>
-
-        <div class="use-card">
-          <span>04</span>
-          <h3>Emergency Support</h3>
-          <p>Useful in harassment, threat or any emergency.</p>
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- APP STATUS -->
-    <section class="section status-section" id="app-status">
-
-      <div class="status-card">
-
-        <div class="play-icon">▶</div>
-
-        <p class="eyebrow">GOOGLE PLAY</p>
-
-        <h2>App Status</h2>
-
-        <div class="testing-badge">
-          <span class="status-dot"></span>
-          Internal Testing (Alpha)
-        </div>
-
-        <p>
-          The app is currently in Internal Testing on Google Play.
-          We are testing its performance, stability and safety
-          features with a limited group of users.
-        </p>
-
-        <p class="status-footer">
-          A public release will be available soon after
-          completing the testing phase.
-        </p>
-
-      </div>
-
-    </section>
-
-
-    <!-- OUR GOAL -->
-    <section class="section goal-section">
-
-      <div class="goal-content">
-
-        <p class="eyebrow">OUR VISION</p>
-
-        <h2>Our <span class="gradient-text">Goal</span></h2>
-
-        <p>
-          To make a safer and more secure environment for everyone
-          using the power of on-device AI and smart mobile technology.
-        </p>
-
-        <div class="goal-symbol">✦</div>
-
-      </div>
-
-    </section>
-
-
-    <!-- FINAL CTA -->
-    <section class="section cta-section">
-
-      <p class="eyebrow">AEGIS VOICE</p>
-
-      <h2>Your Voice.<br>
-        <span class="gradient-text">Your Shield.</span>
-      </h2>
-
-      <p>
-        Smart technology. A proactive approach to personal safety.
-      </p>
-
-      <a
-        href="https://www.instagram.com/aegisvoice?gwpx=MWVwdDlkeHlvdWRjNg=="
-        target="_blank"
-        rel="noopener noreferrer"
-        class="btn btn-primary">
-        Follow Aegis Voice on Instagram ↗
-      </a>
-
-    </section>
-
-  </main>
-
-
-  <!-- FOOTER -->
-  <footer class="footer">
-
-    <div class="footer-main">
-
-      <div class="footer-brand">
-        <img src="assets/images/logo.png" alt="Aegis Voice">
-        <h3>AEGIS VOICE</h3>
-        <p>Your Voice. Your Shield.</p>
-      </div>
-
-      <div class="footer-links">
-        <h4>Explore</h4>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#features">Features</a>
-        <a href="#how-it-works">How It Works</a>
-      </div>
-
-      <div class="footer-links">
-        <h4>Support & Legal</h4>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="data-deletion.html">Delete My Data</a>
-        <a href="help-support.html">Help & Support</a>
-      </div>
-
-      <div class="footer-links">
-        <h4>Connect</h4>
         <a
           href="https://www.instagram.com/aegisvoice?gwpx=MWVwdDlkeHlvdWRjNg=="
           target="_blank"
           rel="noopener noreferrer">
           Instagram ↗
         </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero section" id="home">
+
+      <div class="hero-content">
+
+        <div class="status-pill">
+
+          <span class="status-dot"></span>
+
+          AVAILABLE ON GOOGLE PLAY
+
+        </div>
+
+
+        <p class="eyebrow">
+          VOICE-ACTIVATED EMERGENCY SAFETY PLATFORM
+        </p>
+
+
+        <h1>
+
+          Your Voice,
+
+          <span class="gradient-text">
+            Your Shield.
+          </span>
+
+        </h1>
+
+
+        <p class="hero-description">
+
+          A smart, discreet and fast emergency app that works
+          with your voice, even when you can't use your phone.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+          <a
+            href="https://play.google.com/store/apps/details?id=com.aegisvoice.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary">
+
+            ▶ Get it on Google Play
+
+          </a>
+
+
+          <a href="#features" class="btn btn-outline">
+
+            Explore Features ↗
+
+          </a>
+
+        </div>
+
+
+        <div class="hero-note">
+
+          <span class="note-icon">✦</span>
+
+          A proactive approach to personal safety.
+
+        </div>
+
+
+        <div class="hero-social">
+
+          <a
+            href="https://www.instagram.com/aegisvoice?gwpx=MWVwdDlkeHlvdWRjNg=="
+            target="_blank"
+            rel="noopener noreferrer">
+
+            Follow Aegis Voice on Instagram ↗
+
+          </a>
+
+        </div>
+
       </div>
 
+
+      <!-- HERO IMAGE -->
+
+      <div class="hero-image">
+
+        <div class="image-glow"></div>
+
+        <img
+          src="assets/images/hero.png"
+          alt="Aegis Voice mobile emergency safety application"
+          fetchpriority="high"
+          width="600"
+          height="650">
+
+        <div class="floating-label">
+
+          <span class="status-dot"></span>
+
+          Your Voice. Your Shield.
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section about-section" id="about">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">
+          INTRODUCING AEGIS VOICE
+        </p>
+
+        <h2>
+
+          Safety Starts With
+
+          <span class="gradient-text">
+            Your Voice.
+          </span>
+
+        </h2>
+
+      </div>
+
+
+      <div class="about-content">
+
+        <p>
+
+          Aegis Voice is an emergency safety application
+          developed by EKALAVYU.
+
+          The project focuses on voice-based emergency
+          activation and safety-oriented mobile technology.
+
+        </p>
+
+
+        <p>
+
+          The application is designed to help users initiate
+          an emergency response through a configured Secret
+          Word and access essential safety features.
+
+        </p>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- FEATURES SECTION -->
+
+    <section class="section features-section" id="features">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">
+          WHAT MAKES IT DIFFERENT
+        </p>
+
+        <h2>
+
+          Key
+
+          <span class="gradient-text">
+            Features
+          </span>
+
+        </h2>
+
+        <p>
+          Explore the core safety features of Aegis Voice.
+        </p>
+
+      </div>
+
+
+      <div class="features-grid">
+
+
+        <article class="feature-card">
+
+          <div class="feature-icon orange">
+            🎙
+          </div>
+
+          <h3>
+            Voice Activated SOS
+          </h3>
+
+          <p>
+
+            Use your own Secret Word to instantly trigger
+            an emergency alert.
+
+          </p>
+
+        </article>
+
+
+
+        <article class="feature-card">
+
+          <div class="feature-icon gold">
+            📍
+          </div>
+
+          <h3>
+            Live Location Sharing
+          </h3>
+
+          <p>
+
+            Sends your real-time location to your
+            trusted contacts.
+
+          </p>
+
+        </article>
+
+
+
+        <article class="feature-card">
+
+          <div class="feature-icon orange">
+            ✉
+          </div>
+
+          <h3>
+            SMS Alerts
+          </h3>
+
+          <p>
+
+            Automatically sends an emergency message
+            with your location link.
+
+          </p>
+
+        </article>
+
+
+
+        <article class="feature-card">
+
+          <div class="feature-icon gold">
+            ☎
+          </div>
+
+          <h3>
+            Emergency Call
+          </h3>
+
+          <p>
+
+            Can auto-dial your selected emergency contacts.
+
+          </p>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- HOW IT WORKS -->
+
+    <section class="section how-section" id="how-it-works">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">
+          SIMPLE EMERGENCY WORKFLOW
+        </p>
+
+        <h2>
+
+          How It
+
+          <span class="gradient-text">
+            Works?
+          </span>
+
+        </h2>
+
+      </div>
+
+
+      <div class="steps-container">
+
+
+        <article class="step-card">
+
+          <div class="step-number">
+            01
+          </div>
+
+          <div>
+
+            <h3>
+              Set Up
+            </h3>
+
+            <p>
+
+              Add your emergency contacts and set a
+              Secret Word.
+
+            </p>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="step-card">
+
+          <div class="step-number">
+            02
+          </div>
+
+          <div>
+
+            <h3>
+              Monitoring
+            </h3>
+
+            <p>
+
+              The app runs in the background and keeps
+              listening for your Secret Word.
+
+            </p>
+
+          </div>
+
+        </article>
+
+
+
+        <article class="step-card">
+
+          <div class="step-number">
+            03
+          </div>
+
+          <div>
+
+            <h3>
+              Emergency Trigger
+            </h3>
+
+            <p>
+
+              Say your Secret Word (e.g. "Help Me").
+              The app can initiate the emergency workflow.
+
+            </p>
+
+
+            <ul class="check-list">
+
+              <li>
+                Gets your live location
+              </li>
+
+              <li>
+                Sends SMS with location link
+              </li>
+
+              <li>
+                Initiates an emergency call to
+                your selected contacts
+              </li>
+
+            </ul>
+
+          </div>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- USE CASES -->
+
+    <section class="section use-section">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">
+          BUILT FOR REAL-WORLD NEEDS
+        </p>
+
+        <h2>
+
+          Use
+
+          <span class="gradient-text">
+            Cases
+          </span>
+
+        </h2>
+
+      </div>
+
+
+      <div class="use-grid">
+
+
+        <div class="use-card">
+
+          <span>01</span>
+
+          <h3>
+            Personal Safety
+          </h3>
+
+          <p>
+            Personal safety in unsafe situations.
+          </p>
+
+        </div>
+
+
+
+        <div class="use-card">
+
+          <span>02</span>
+
+          <h3>
+            Women & Students
+          </h3>
+
+          <p>
+            For women, students, professionals and travelers.
+          </p>
+
+        </div>
+
+
+
+        <div class="use-card">
+
+          <span>03</span>
+
+          <h3>
+            Quick Response
+          </h3>
+
+          <p>
+            Quick and discreet emergency response.
+          </p>
+
+        </div>
+
+
+
+        <div class="use-card">
+
+          <span>04</span>
+
+          <h3>
+            Emergency Support
+          </h3>
+
+          <p>
+            Useful in harassment, threat or any emergency.
+          </p>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- APP STATUS -->
+
+    <section class="section status-section" id="app-status">
+
+      <div class="status-card">
+
+        <div class="play-icon">
+          ▶
+        </div>
+
+
+        <p class="eyebrow">
+          GOOGLE PLAY
+        </p>
+
+
+        <h2>
+          Available on Google Play
+        </h2>
+
+
+        <div class="testing-badge">
+
+          <span class="status-dot"></span>
+
+          Now Available
+
+        </div>
+
+
+        <p>
+
+          Aegis Voice is available on Google Play.
+
+          Download the application and explore its
+          voice-activated emergency safety features.
+
+        </p>
+
+
+        <a
+          href="https://play.google.com/store/apps/details?id=com.aegisvoice.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary">
+
+          Download Aegis Voice ↗
+
+        </a>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- OUR GOAL -->
+
+    <section class="section goal-section">
+
+      <div class="goal-content">
+
+        <p class="eyebrow">
+          OUR VISION
+        </p>
+
+
+        <h2>
+
+          Our
+
+          <span class="gradient-text">
+            Goal
+          </span>
+
+        </h2>
+
+
+        <p>
+
+          To make a safer and more secure environment for everyone
+          using the power of on-device AI and smart mobile technology.
+
+        </p>
+
+
+        <div class="goal-symbol">
+          ✦
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- FINAL CALL TO ACTION -->
+
+    <section class="section cta-section">
+
+      <p class="eyebrow">
+        AEGIS VOICE
+      </p>
+
+
+      <h2>
+
+        Your Voice.
+
+        <br>
+
+        <span class="gradient-text">
+          Your Shield.
+        </span>
+
+      </h2>
+
+
+      <p>
+
+        Smart technology.
+        A proactive approach to personal safety.
+
+      </p>
+
+
+      <div class="hero-buttons"
+           style="justify-content:center;">
+
+        <a
+          href="https://play.google.com/store/apps/details?id=com.aegisvoice.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary">
+
+          Get it on Google Play ↗
+
+        </a>
+
+
+        <a
+          href="https://www.instagram.com/aegisvoice?gwpx=MWVwdDlkeHlvdWRjNg=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline">
+
+          Follow on Instagram ↗
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+
+    <div class="footer-main">
+
+
+      <!-- BRAND -->
+
+      <div class="footer-brand">
+
+        <img
+          src="assets/images/logo.png"
+          alt="Aegis Voice Logo"
+          width="55"
+          height="55">
+
+        <h3>
+          AEGIS VOICE
+        </h3>
+
+        <p>
+          YOUR VOICE. YOUR SHIELD.
+        </p>
+
+        <a
+          class="footer-social"
+          href="https://www.instagram.com/aegisvoice?gwpx=MWVwdDlkeHlvdWRjNg=="
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Instagram ↗
+
+        </a>
+
+      </div>
+
+
+
+      <!-- EXPLORE -->
+
+      <div class="footer-links">
+
+        <h4>
+          Explore
+        </h4>
+
+        <a href="#home">
+          Home
+        </a>
+
+        <a href="#about">
+          About
+        </a>
+
+        <a href="#features">
+          Features
+        </a>
+
+        <a href="#how-it-works">
+          How It Works
+        </a>
+
+      </div>
+
+
+
+      <!-- SUPPORT -->
+
+      <div class="footer-links">
+
+        <h4>
+          Help & Legal
+        </h4>
+
+        <a href="help-guide.html">
+          Help & Support
+        </a>
+
+        <a href="privacy-policy.html">
+          Privacy Policy
+        </a>
+
+        <a href="data-deletion.html">
+          Delete My Data
+        </a>
+
+      </div>
+
+
+
+      <!-- DOWNLOAD -->
+
+      <div class="footer-links">
+
+        <h4>
+          Download
+        </h4>
+
+        <a
+          href="https://play.google.com/store/apps/details?id=com.aegisvoice.app"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Google Play ↗
+
+        </a>
+
+        <a
+          href="https://www.instagram.com/aegisvoice?gwpx=MWVwdDlkeHlvdWRjNg=="
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Instagram ↗
+
+        </a>
+
+      </div>
+
+
     </div>
+
+
+
+    <!-- DISCLAIMER -->
+
+    <div class="footer-disclaimer">
+
+      Aegis Voice is a safety-support application.
+      It does not replace official emergency services.
+      Emergency assistance availability may depend on
+      device permissions, network connectivity and device conditions.
+
+    </div>
+
+
+
+    <!-- COPYRIGHT -->
 
     <div class="footer-bottom">
-      <p>
-        © <span id="currentYear">2026</span> Aegis Voice.
-        All Rights Reserved.
-      </p>
 
       <p>
-        A Proactive Safety App by <strong>EKALAVYU STARTUP</strong>
+
+        © <span id="currentYear">2026</span>
+        Aegis Voice. All Rights Reserved.
+
       </p>
+
+
+      <p>
+
+        A Proactive Safety App by
+
+        <strong>
+          EKALAVYU STARTUP
+        </strong>
+
+      </p>
+
     </div>
+
 
   </footer>
 
+
+
+  <!-- JAVASCRIPT -->
+
   <script src="js/script.js"></script>
+
 
 </body>
 </html>
